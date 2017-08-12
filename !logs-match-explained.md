@@ -7,6 +7,9 @@ The system checks the logs for every player in the team with a specific log limi
 
 ### minimal amount of players:
 6 (6v6): 5
+
 9 (9v9): 7
+
 4 (4v4): 3
+
 2 (2v2): 2 
