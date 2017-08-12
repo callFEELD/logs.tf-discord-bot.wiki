@@ -16,4 +16,5 @@ so just replace [DISCORD ID] with your Discord ID and [STEAMID64] with your Stea
 
 !!!If you want to add another moderator just do this
 (add a , after "[YOUR STEAMID64]" and append: "[another Discord ID]": "[another SteamID64]")
+
 `{"moderators": {"[YOUR DISCORD ID]": "[YOUR STEAMID64]", "[another Discord ID]": "[another SteamID64]"}, "users": {}, "teams": []}`
