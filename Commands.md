@@ -19,6 +19,9 @@ shows the available teams
 - `!logs teams <teamname> players`
 shows the players in the team
 
+- `!logs addme <SteamID64>`
+adds your self to the bot with your steamid
+
 If you are a moderator you can create/delete teams, add/remove players to the system, add/remove players to teams
 These commands list can also be triggered with the commmand `!logs modhelp`
 
