@@ -3,6 +3,6 @@ If you are still on the Discord Developer Site (https://discordapp.com/developer
 Then use this Client ID and add this to this url:
 > https://discordapp.com/api/oauth2/authorize?client_id=[yourBotsClientID]&scope=bot&permissions=0
 
-(Just remove "[your Bots Client ID]" and fill it with your number you got)
+(Just remove "[yourBotsClientID]" and fill it with your number you got)
 
 After that you only have to go to that link with your browser and authorise this bot to the server you want to.
